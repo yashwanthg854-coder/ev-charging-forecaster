@@ -177,7 +177,7 @@ Without a key, the app uses a simulated Bengaluru climate model automatically.
 B.E. Electrical & Electronics Engineering
 Sri Sairam College of Engineering, Bengaluru — 2025
 
-📧 Connect on [LinkedIn](https://linkedin.com/in/Yashwanth) | 💻 [GitHub](https://github.com/yashwanthg854-coder)
+📧 Connect on [LinkedIn](https://www.linkedin.com/in/yashwanth-gowda-3aabb8307) 💻 [GitHub](https://github.com/yashwanthg854-coder)
 
 ---
 
